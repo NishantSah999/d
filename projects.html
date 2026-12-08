@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Nishant Sah | Web Developer & AI Enthusiast</title>
+    <meta name="description" content="Explore projects by Nishant Sah - Smart Bus Management System, AI Chatbot, and Sulav Stores Management System.">
+    <meta name="author" content="Nishant Sah">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nishantsah.com/projects.html">
+    <meta property="og:title" content="Projects - Nishant Sah | Web Developer & AI Enthusiast">
+    <meta property="og:description" content="Explore projects by Nishant Sah - Smart Bus Management System, AI Chatbot, and Sulav Stores Management System.">
+    <meta property="og:image" content="https://nishantsah.com/assets/images/og-image.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://nishantsah.com/projects.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="manifest" href="manifest.webmanifest">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="nav-logo-link">NISHANT SAH</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link nav-link-active">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">My Projects</h1>
+                <p class="page-subtitle">A collection of projects I've built and worked on</p>
+            </div>
+        </section>
+
+        <!-- Project Filters -->
+        <section class="project-filters">
+            <div class="container">
+                <div class="filter-buttons" role="group" aria-label="Filter projects by category">
+                    <button class="filter-btn filter-btn-active" data-filter="all" aria-pressed="true">All</button>
+                    <button class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+                    <button class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+                    <button class="filter-btn" data-filter="software" aria-pressed="false">Software Systems</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-gallery">
+            <div class="container">
+                <div class="projects-grid-large" id="projectsGrid">
+                    <!-- Project 1: Smart Bus -->
+                    <article class="project-card-large" data-category="software" id="smart-bus">
+                        <div class="project-card-large-content">
+                            <div class="project-card-large-header">
+                                <div class="project-card-meta">
+                                    <span class="project-category">Software Systems</span>
+                                </div>
+                                <h2 class="project-card-large-title">Smart Bus Management & Safety System</h2>
+                                <p class="project-card-large-description">
+                                    A team project addressing school transportation management with GPS and dashcam integration for monitoring and safety alerts.
+                                </p>
+                            </div>
+                            <div class="project-card-large-body">
+                                <div class="project-tags">
+                                    <span class="project-tag">HTML/CSS/JS</span>
+                                    <span class="project-tag">Python</span>
+                                    <span class="project-tag">IoT/GPS</span>
+                                    <span class="project-tag">Team Project</span>
+                                </div>
+                                <p class="project-role"><strong>My Role:</strong> Frontend Developer, Researcher & Presenter</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: AI Chatbot -->
+                    <article class="project-card-large" data-category="ai" id="ai-chatbot">
+                        <div class="project-card-large-content">
+                            <div class="project-card-large-header">
+                                <div class="project-card-meta">
+                                    <span class="project-category">AI</span>
+                                </div>
+                                <h2 class="project-card-large-title">AI Chatbot</h2>
+                                <p class="project-card-large-description">
+                                    A live AI assistant with conversational capabilities, built to help with queries and coding assistance.
+                                </p>
+                            </div>
+                            <div class="project-card-large-body">
+                                <div class="project-tags">
+                                    <span class="project-tag">JavaScript</span>
+                                    <span class="project-tag">AI/LLM</span>
+                                    <span class="project-tag">Live Project</span>
+                                </div>
+                                <div class="project-links">
+                                    <!-- Update with actual URLs when available -->
+                                    <span class="project-link-note">Live demo URL and repository to be added when available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Sulav Stores -->
+                    <article class="project-card-large" data-category="web" id="sulav-stores">
+                        <div class="project-card-large-content">
+                            <div class="project-card-large-header">
+                                <div class="project-card-meta">
+                                    <span class="project-category">Web Development</span>
+                                </div>
+                                <h2 class="project-card-large-title">Sulav Stores Management System</h2>
+                                <p class="project-card-large-description">
+                                    A management system designed for a family grocery business with inventory and sales tracking features.
+                                </p>
+                            </div>
+                            <div class="project-card-large-body">
+                                <div class="project-tags">
+                                    <span class="project-tag">HTML/CSS/JS</span>
+                                    <span class="project-tag">JavaScript</span>
+                                    <span class="project-tag">Management System</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="empty-state" id="emptyState" style="display: none;">
+                    <p>No projects found in this category.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section -->
+        <section class="case-studies">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Project Case Studies</h2>
+                    <p class="section-subtitle">Detailed breakdowns of each project</p>
+                </div>
+
+                <!-- Smart Bus Case Study -->
+                <article class="case-study" id="smart-bus-detail">
+                    <header class="case-study-header">
+                        <h3 class="case-study-title">Smart Bus Management & Safety System</h3>
+                        <p class="case-study-subtitle">School Transportation Management with Safety Monitoring</p>
+                    </header>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Overview</h4>
+                        <p class="case-study-text">
+                            A team project designed to address the challenge of managing multiple school buses and monitoring driving safety. The project combines software with GPS and dashcam hardware to create a comprehensive transportation management solution.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">The Problem</h4>
+                        <p class="case-study-text">
+                            School transportation management presents challenges in coordinating multiple buses, ensuring student safety, and monitoring vehicle operations. There was a need for a system to track buses and provide safety monitoring capabilities.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Our Proposed Solution</h4>
+                        <p class="case-study-text">
+                            The Smart Bus system aims to monitor vehicle location via GPS and observe driving conditions through dashcam integration. When issues are detected, the system can notify authorized school personnel (such as the principal) with relevant information including GPS location and live camera footage.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">System Workflow</h4>
+                        <div class="workflow-diagram" role="img" aria-label="System workflow diagram showing vehicle camera and GPS collecting data, monitoring and detection, then alerting authorized school personnel">
+                            <div class="workflow-step">
+                                <div class="workflow-box">Vehicle Camera & GPS</div>
+                                <div class="workflow-arrow">→</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-box">Data Collection</div>
+                                <div class="workflow-arrow">→</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-box">Monitoring & Detection</div>
+                                <div class="workflow-arrow">→</div>
+                            </div>
+                            <div class="workflow-step">
+                                <div class="workflow-box">Alert to Authorized School Personnel</div>
+                            </div>
+                        </div>
+                        <p class="workflow-note"><em>Conceptual workflow - implementation status to be confirmed.</em></p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Hardware and Software Components</h4>
+                        <ul class="case-study-list">
+                            <li><strong>Hardware:</strong> GPS module, Dashcam</li>
+                            <li><strong>Software:</strong> Web interface (HTML, CSS, JavaScript), Python (for processing components)</li>
+                            <li><strong>Integration:</strong> GPS tracking and camera feed integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">My Contribution</h4>
+                        <ul class="case-study-list">
+                            <li>Frontend development of the web interface</li>
+                            <li>Research on system requirements and implementation approach</li>
+                            <li>Presenter for the project demonstration</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Team Collaboration</h4>
+                        <p class="case-study-text">
+                            Worked as part of a team to design and develop the Smart Bus system. Collaborative effort in planning, development, and presentation.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Demonstration and Presentation</h4>
+                        <p class="case-study-text">
+                            Our team presented our project and explained our ideas to Hon. Sasmit Pokhrel at an educational exhibition. This was a valuable opportunity to showcase our work and receive feedback.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Challenges and Lessons Learned</h4>
+                        <p class="case-study-text">
+                            Working with hardware integration (GPS and camera) presented unique challenges. This project taught me the importance of interdisciplinary collaboration, research skills, and effective communication when presenting technical concepts to different audiences.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Future Improvements</h4>
+                        <p class="case-study-text">
+                            Potential enhancements could include more robust alert mechanisms, improved user interfaces for administrators, and expanded monitoring capabilities. Specific features would need to be implemented based on actual requirements and testing.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- AI Chatbot Case Study -->
+                <article class="case-study" id="ai-chatbot-detail">
+                    <header class="case-study-header">
+                        <h3 class="case-study-title">AI Chatbot</h3>
+                        <p class="case-study-subtitle">Conversational AI Assistant</p>
+                    </header>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Overview</h4>
+                        <p class="case-study-text">
+                            A live and working AI chatbot designed to assist users with queries and provide coding assistance. Built as a practical exploration of AI integration in web applications.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">What It Does</h4>
+                        <p class="case-study-text">
+                            The chatbot serves as a conversational AI assistant that can help users with various questions and provide assistance with coding-related queries.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Who It's Designed For</h4>
+                        <p class="case-study-text">
+                            Designed for users who need quick answers, assistance with technical questions, and coding help.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Technologies Used</h4>
+                        <ul class="case-study-list">
+                            <li><strong>Frontend:</strong> JavaScript, HTML, CSS</li>
+                            <li><strong>AI Integration:</strong> AI/LLM service (specific provider to be documented)</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Implementation</h4>
+                        <p class="case-study-text">
+                            Built the web interface and integrated AI capabilities to create an interactive chatbot experience. The project demonstrates practical application of AI APIs in a web environment.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Challenges and Lessons Learned</h4>
+                        <p class="case-study-text">
+                            Working with AI API integration taught me about handling asynchronous requests, managing API responses, and creating smooth user experiences. Understanding rate limits and response handling was an important learning aspect.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Links</h4>
+                        <div class="project-links-detailed">
+                            <p class="project-link-note"><strong>Live Demo:</strong> URL to be provided</p>
+                            <p class="project-link-note"><strong>Repository:</strong> URL to be provided</p>
+                            <p class="project-link-note"><em>Please update the configuration with actual project URLs.</em></p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sulav Stores Case Study -->
+                <article class="case-study" id="sulav-stores-detail">
+                    <header class="case-study-header">
+                        <h3 class="case-study-title">Sulav Stores Management System</h3>
+                        <p class="case-study-subtitle">Grocery Store Management Solution</p>
+                    </header>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Overview</h4>
+                        <p class="case-study-text">
+                            A management system designed for a family grocery business to help streamline store operations. The project addresses common challenges in small retail businesses.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Purpose</h4>
+                        <p class="case-study-text">
+                            Designed to improve grocery-store operations by providing digital management of products, inventory, and sales. Aimed at helping the family business transition to more organized record-keeping.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Potential Features</h4>
+                        <ul class="case-study-list">
+                            <li>Product management and pricing</li>
+                            <li>Inventory tracking and stock monitoring</li>
+                            <li>Sales recording and management</li>
+                            <li>Basic reporting capabilities</li>
+                        </ul>
+                        <p class="feature-note"><em>Specific implemented features may vary - please verify actual functionality.</em></p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Technologies Used</h4>
+                        <ul class="case-study-list">
+                            <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Development Status</h4>
+                        <p class="case-study-text">
+                            This project is in development/implementation phase for a family business use case. It is not confirmed to be in daily production use at the time of writing.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <h4 class="case-study-section-title">Challenges and Lessons Learned</h4>
+                        <p class="case-study-text">
+                            Building for a real business use case required understanding practical requirements. Working with real-world constraints and thinking about usability for non-technical users was a valuable learning experience.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">Nishant Sah</h3>
+                    <p class="footer-tagline">Web Developer & AI Enthusiast</p>
+                    <p class="footer-location">Janakpur, Nepal</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item">
+                            <a href="index.html" class="footer-link">Home</a>
+                        </li>
+                        <li class="footer-link-item">
+                            <a href="about.html" class="footer-link">About</a>
+                        </li>
+                        <li class="footer-link-item">
+                            <a href="projects.html" class="footer-link">Projects</a>
+                        </li>
+                        <li class="footer-link-item">
+                            <a href="contact.html" class="footer-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-heading">Connect</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item">
+                            <a href="https://github.com/" class="footer-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub (update with your actual profile)">GitHub</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; <span id="currentYear"></span> Nishant Sah. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>
