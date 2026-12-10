@@ -1,0 +1,222 @@
+/* Responsive Design */
+
+/* Tablet and Mobile Navigation */
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: block;
+    }
+    
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: var(--bg-primary);
+        border-bottom: 1px solid var(--border-color);
+        gap: 0;
+        display: none;
+        box-shadow: var(--shadow-md);
+    }
+    
+    .nav-menu.active {
+        display: flex;
+    }
+    
+    .nav-item {
+        width: 100%;
+        border-top: 1px solid var(--border-light);
+    }
+    
+    .nav-link {
+        display: block;
+        padding: var(--space-md) var(--space-lg);
+        width: 100%;
+    }
+    
+    .nav-link-active::after {
+        display: none;
+    }
+    
+    /* Hero */
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+        text-align: center;
+    }
+    
+    .hero-name {
+        font-size: var(--font-size-4xl);
+    }
+    
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .hero-actions {
+        justify-content: center;
+    }
+    
+    .hero-avatar {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .hero-avatar-initials {
+        font-size: var(--font-size-3xl);
+    }
+    
+    /* Sections */
+    .section-header {
+        margin-bottom: var(--space-2xl);
+    }
+    
+    /* Projects Grid */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Skills */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+    
+    /* About */
+    .about-cta {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .about-cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Contact */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-2xl);
+    }
+    
+    /* Projects Page */
+    .project-card-large {
+        padding: var(--space-lg);
+    }
+    
+    .project-card-large-title {
+        font-size: var(--font-size-xl);
+    }
+    
+    .filter-buttons {
+        justify-content: flex-start;
+    }
+    
+    /* Case Studies */
+    .case-study {
+        padding-bottom: var(--space-2xl);
+        margin-bottom: var(--space-2xl);
+    }
+    
+    .case-study-title {
+        font-size: var(--font-size-2xl);
+    }
+    
+    /* Workflow Diagram */
+    .workflow-diagram {
+        flex-direction: column;
+    }
+    
+    .workflow-step {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .workflow-arrow {
+        transform: rotate(90deg);
+    }
+    
+    /* Error Page */
+    .error-title {
+        font-size: 4rem;
+    }
+    
+    .error-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .error-actions .btn {
+        width: 100%;
+    }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 var(--space-md);
+    }
+    
+    .nav-container {
+        padding: 0 var(--space-md);
+    }
+    
+    .hero {
+        padding: var(--space-3xl) 0 var(--space-2xl);
+    }
+    
+    .hero-name {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .hero-title {
+        font-size: var(--font-size-lg);
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    h1 {
+        font-size: var(--font-size-3xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .section-header {
+        margin-bottom: var(--space-xl);
+    }
+    
+    .project-card-content {
+        padding: var(--space-md);
+    }
+    
+    .project-card-large {
+        padding: var(--space-md);
+    }
+    
+    .case-study-header {
+        margin-bottom: var(--space-xl);
+    }
+}
+
+/* High Resolution */
+@media (min-width: 1400px) {
+    :root {
+        --container-max-width: 1240px;
+    }
+}
